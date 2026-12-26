@@ -1,0 +1,6 @@
+{
+  "name": "Gogozune",
+  "id": "dev.gogozune.app",
+  "version": "0.1.0",
+  "main": "./cmd/gogozune"
+}
