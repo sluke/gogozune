@@ -6,6 +6,24 @@
 
 全程不拆机、不刷机、不升降级、不格式化、不恢复出厂设置。
 
+## 界面预览
+
+> 以下截图由 MyGo 无头 UI 测试器使用合成测试数据渲染，不含任何真实设备信息。
+
+![艺人三栏浏览器（浅色）](assets/screenshots/artists-light.png)
+
+| 专辑网格（深色） | 同步计划预览 |
+| --- | --- |
+| ![专辑网格（深色）](assets/screenshots/album-grid-dark.png) | ![同步计划预览](assets/screenshots/plan-preview-light.png) |
+
+| 播放列表管理（Full Manage） | 曲目元数据编辑 |
+| --- | --- |
+| ![播放列表管理（Full Manage）](assets/screenshots/playlists-full-manage-light.png) | ![曲目元数据编辑](assets/screenshots/edit-track-info-light.png) |
+
+| 照片视图 | 视频视图 |
+| --- | --- |
+| ![照片视图](assets/screenshots/photos-light.png) | ![视频视图](assets/screenshots/videos-light.png) |
+
 ---
 
 ## 架构介绍

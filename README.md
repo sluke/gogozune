@@ -6,6 +6,24 @@ A native macOS desktop app and read-only diagnostic CLI for browsing, backing up
 
 No hardware modification, jailbreaking, firmware flashing, formatting, or factory reset is performed.
 
+## Screenshots
+
+> Rendered from MyGo's headless UI tester using synthetic sample data.
+
+![Artists 3-Column Browser (Light)](assets/screenshots/artists-light.png)
+
+| Album Grid (Dark) | Sync Plan Preview |
+| --- | --- |
+| ![Album Grid (Dark)](assets/screenshots/album-grid-dark.png) | ![Sync Plan Preview](assets/screenshots/plan-preview-light.png) |
+
+| Playlists (Full Manage) | Track Metadata Editor |
+| --- | --- |
+| ![Playlists (Full Manage)](assets/screenshots/playlists-full-manage-light.png) | ![Edit Track Info](assets/screenshots/edit-track-info-light.png) |
+
+| Photos | Videos |
+| --- | --- |
+| ![Photos](assets/screenshots/photos-light.png) | ![Videos](assets/screenshots/videos-light.png) |
+
 ---
 
 ## Architecture

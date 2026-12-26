@@ -163,17 +163,19 @@ func TestUIFullManageUnlockAndEditors(t *testing.T) {
 		t.Fatal(err)
 	}
 	ctrl.playlistSel.Set(200)
-	tt.Advance(180 * time.Millisecond)
+	tt.Advance(3500 * time.Millisecond)
 	if !tt.HasText("Add Tracks…") || !tt.HasText("Rename…") || !tt.HasText("Delete…") {
 		t.Fatalf("expected playlist edit buttons in Full Manage mode, texts=%q", tt.Texts())
 	}
+	dumpShot(t, tt, "playlists-full-manage-light.png")
 
 	// Track edit dialog saves changes to device.
 	ctrl.openEditTracks([]uint32{1})
-	tt.Advance(120 * time.Millisecond)
+	tt.Advance(350 * time.Millisecond)
 	if !tt.HasText("Edit Track Info") {
 		t.Fatalf("expected Edit Track Info dialog, texts=%q", tt.Texts())
 	}
+	dumpShot(t, tt, "edit-track-info-light.png")
 	ctrl.trackEditTitle.Set("Starlight (Edited)")
 	tt.Advance(80 * time.Millisecond)
 	if err := tt.Click("Save"); err != nil {
@@ -265,6 +267,7 @@ func TestUIBrowsingNavigationAndSearch(t *testing.T) {
 	if !tt.HasText("sunset.jpg") || !tt.HasText("cityline.jpg") {
 		t.Errorf("expected Photos grid items, texts=%q", tt.Texts())
 	}
+	dumpShot(t, tt, "photos-light.png")
 	if err := tt.Click("Videos"); err != nil {
 		t.Fatal(err)
 	}
@@ -272,6 +275,7 @@ func TestUIBrowsingNavigationAndSearch(t *testing.T) {
 	if !tt.HasText("demo_clip.wmv") {
 		t.Errorf("expected Videos table item, texts=%q", tt.Texts())
 	}
+	dumpShot(t, tt, "videos-light.png")
 
 	// Artists, sidebar toggle, and search.
 	if err := tt.Click("Artists"); err != nil {
